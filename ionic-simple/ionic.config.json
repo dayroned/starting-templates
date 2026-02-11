@@ -1,0 +1,7 @@
+{
+  "name": "ionic-simple",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}

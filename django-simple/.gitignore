@@ -1,0 +1,60 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+
+# ---- Virtual environments ----
+.venv/
+venv/
+ENV/
+env/
+
+# ---- Django ----
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+
+# Django local settings / secrets
+.env
+.env.*
+!.env.example
+config/settings/local.py
+config/settings/dev.py
+
+# ---- Build / packaging ----
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ---- IDEs / editors ----
+.vscode/
+.idea/
+*.iml
+
+# ---- macOS ----
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+
+# ---- Node / frontend (if you add it later) ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- Misc ----
+*.swp
+*.swo
